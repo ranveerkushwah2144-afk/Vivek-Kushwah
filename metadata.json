@@ -1,0 +1,6 @@
+{
+  "name": "KEVIV AI",
+  "description": "Bilingual digital studio and live AI learning hub by Vivek, featuring AI tools, video editing, Hindi content creation, digital solutions, online learning, and audio dubbing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
